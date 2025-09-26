@@ -13,5 +13,6 @@ Ik vond de feedback die ik heb ontvangen van mijn medestudenten duidelijk. Ik be
 Ik denk dat de ander veel heeft gehad van mijn feedback, ik ben er wat dieper op in gegaan zodat alles helder is. De volgende keer wil ik me meer focussen op <a> en <button> tags in HTML wat het verschil is en wanneer je welke gebruikt.
 
 **Tips van onze mentor (Anouk):**
+
 Anouk had als tip gegeven om het verschil te leren tussen <a> en <button> tags en wanneer je welke gebruikt. Ze heeft een link gedeeld in een Feedback issue in the client website repo.
 
