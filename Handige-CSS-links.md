@@ -18,3 +18,6 @@ https://www.youtube.com/@KevinPowell/videos
 
 7. CSS weekly:
 https://css-weekly.com/ 
+
+8. Coding2GO YouTube kanaal:
+https://www.youtube.com/@coding2go
