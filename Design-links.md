@@ -1,0 +1,2 @@
+- Visuele hiërarchie: https://youtu.be/9-oefwZ6Z74?si=RT4et7UPoZN-B3uJ
+- UI colors: https://youtu.be/vvPklRN0Tco?si=dlhdbWf5ba9Rinz0
