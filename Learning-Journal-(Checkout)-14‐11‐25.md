@@ -5,4 +5,4 @@ Ik heb feedback gegeven over de namen van custom properties, dat ze beter een du
 Het nesten van CSS selectoren en duidelijke en kortere namen geven aan custom properties.
 
 ### Je hebt issues assigned gekregen; wanneer ga je deze issues verwerken?
-Ik ben van plan om de issues die ik aan mezelf heb assigned dit weekend te verwerken.
+Ik ben van plan om de issues die ik aan mezelf heb assigned dit weekend ermee te beginnen.
