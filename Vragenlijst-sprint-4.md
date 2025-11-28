@@ -63,6 +63,8 @@
 16. Ik weet wat keyframe animaties in CSS zijn, hoe je ze kunt gebruiken, hoe ze verschillen van transitions, en wanneer je wat inzet.
 
 **- 2 pnt**
+
+https://github.com/EmreBahar0912/look-and-feel-corporate-identity/blob/21c497dbb2902ac503456190528ec7913c58be89/styles/style.css#L398-L448
  
 17. Ik weet het verschil tussen feedback en feedforward in een User Interface, hoe die samenwerken, en hoe duidelijke labels de User Interface beter kunnen maken.
 
