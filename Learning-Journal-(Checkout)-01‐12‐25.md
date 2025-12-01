@@ -1,0 +1,2 @@
+Bedenk drie leervragen op basis van de stof van vandaag (waar wil je de komende tijd aan werken?)
+Welke JavaScript begrippen uit de Vragenlijst van de Retrospect ken je nog niet, en ga je via de JS Fundamentals deeltaak oefenen?
