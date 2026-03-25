@@ -76,7 +76,7 @@ Zorgt dat een string aan text gelezen kan worden in JS als JSON.
 **Antwoord:** *Een query parameter kun je zien als het stukje informatie achter een URL. Voorbeeld:*
 
 - Op wat voor soort data kun je for loops gebruiken?
-Ze werken voor arrays, dus een lijst met data.
+
 **Antwoord:** *Op data die je herhaalt, dus een lijst met gegevens [array].*
 
 - Welke Liquid tags ken je inmiddels?
@@ -84,5 +84,5 @@ Ze werken voor arrays, dus een lijst met data.
 **Antwoord:** *{% if %}, {%  endif %}, {% for %}, {% endfor %}, {% else %} en {% elsif %}*
 
 - Wat versta jij onder URL design, en nette URLs?
-Een korte, overzichtelijke en duidelijk URL adres. Voorbeeld: example.com/running-shoes
+
 **Antwoord:** *Zo kort mogelijke URL die duidelijkheid geeft over de pagina die gerenderd gaat worden.*
