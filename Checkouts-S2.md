@@ -90,5 +90,5 @@ Zorgt dat een string aan text gelezen kan worden in JS als JSON.
 ## Week 3
 Er waren geen checkouts in week 3.
 
-#Sprint 8
+# Sprint 8
 Er waren geen checkouts in Sprint 8.
