@@ -1,0 +1,88 @@
+# Sprint 7
+
+## Week 1
+
+### Ma 2 feb
+- Hoe link je bestanden vanuit je public map?
+
+**Antwoord:** *Je linkt bestanden vanuit je public map doormiddel van een "/" voor je link te zetten. Je doet doet dus alsof public niet bestaat bij het verwijzen naar een link. Voorbeeld: /style/styles.css*
+
+- Wanneer moet je je server herstarten?
+
+**Antwoord:** *Wanneer je aanpassingen maakt in het server.js bestand.*
+
+- Wat moet je doen om je server te herstarten?
+
+**Antwoord:** *In de terminal (shortcut = ctr + `) en dan vervolgens ctr + c in te toetsen om de server te stoppen. Om het weer op te starten toets je in de terminal npm start in.*
+
+- Heb je syntax highlighting voor liquid code aan staan?
+
+**Antwoord:** *Ja, ik heb Shopify Liquid.*
+
+- Hoe open je de terminal met je keyboard?
+
+**Antwoord:** *Door ctr + ` in te toetsen.*
+
+- Wat staat er in de node_modules map?
+
+**Antwoord:** *In de node_modules map staan packages gemaakt door open source developers die je gratis mag gebruiken.*
+
+- Welke liquid filters heb je al gebruikt?
+
+**Antwoord:** *{{ person.name }} & {{ person.age }} om mijn naam en leeftijd uit de database te halen.*
+
+### Wo 4 feb
+- Hoe zou je Liquid beschrijven?
+
+**Antwoord:** *Liquid zou je kunnen beschrijven als programmeertaal waarmee je dynamische data op kunt halen uit een database.*
+
+- Wat kun je met Liquid filters doen?
+
+**Antwoord:** *Met Liquid filters kun je data ophalen uit een database.*
+
+- Kun je Liquid code in de browser zien als je de HTML broncode bekijkt?
+
+**Antwoord:** *Nee, dit kun je niet zien. De Liquid code verandert dan in een string.*
+
+- Waar wordt Liquid code uitgevoerd?
+
+**Antwoord:** *Liquid code wordt op de server uitgevoerd.*
+
+Waar wordt HTML uitgevoerd?
+
+**Antwoord:** *HTML wordt in de browser uitgevoerd.*
+
+- Wat is een route?
+
+**Antwoord:** *Een route is het stukje dat achter de URL staat. Voorbeeld:*
+
+- Wat hebben routes met bestandsnamen te maken?
+
+**Antwoord:** *De naam van de route en bestandsnaam kun je aan elkaar koppelen. Wanneer een gebruiker op een route link klikt dan wordt de file daarvan gerenderd.*
+
+- Kun je in je browser zien welke bestandsnamen je voor views hebt gebruikt? Kon dat vorig semester wel?
+
+**Antwoord:** *Ja, dit kan bij Network onder inspector mode. Vorig semester kon dat niet, want toen deden we niks op de server (boring).*
+
+- Wat doet JSON.parse()?
+Zorgt dat een string aan text gelezen kan worden in JS als JSON.
+**Antwoord:** *JSON.parse() zorgt ervoor dat een parameter gelezen kan worden in in JS als JSON object.*
+
+## Week 2
+
+### Wo 11 feb
+- Wat is een query parameter?
+
+**Antwoord:** *Een query parameter kun je zien als het stukje informatie achter een URL. Voorbeeld:*
+
+- Op wat voor soort data kun je for loops gebruiken?
+Ze werken voor arrays, dus een lijst met data.
+**Antwoord:** *Op data die je herhaalt, dus een lijst met gegevens [array].*
+
+- Welke Liquid tags ken je inmiddels?
+
+**Antwoord:** *{% if %}, {%  endif %}, {% for %}, {% endfor %}, {% else %} en {% elsif %}*
+
+- Wat versta jij onder URL design, en nette URLs?
+Een korte, overzichtelijke en duidelijk URL adres. Voorbeeld: example.com/running-shoes
+**Antwoord:** *Zo kort mogelijke URL die duidelijkheid geeft over de pagina die gerenderd gaat worden.*
