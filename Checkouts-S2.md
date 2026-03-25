@@ -86,3 +86,9 @@ Zorgt dat een string aan text gelezen kan worden in JS als JSON.
 - Wat versta jij onder URL design, en nette URLs?
 
 **Antwoord:** *Zo kort mogelijke URL die duidelijkheid geeft over de pagina die gerenderd gaat worden.*
+
+## Week 3
+Er waren geen checkouts in week 3.
+
+#Sprint 8
+Er waren geen checkouts in Sprint 8.
