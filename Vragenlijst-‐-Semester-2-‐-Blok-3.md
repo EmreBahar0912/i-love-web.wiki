@@ -99,7 +99,7 @@
 
 - Nee, dit weet ik nog niet. **(0p)**
 
-**- Totaal aantal punten: np**
+**- Totaal aantal punten: 35p**
 
 ## Vragenlijst Sprint 9
 **Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken**
