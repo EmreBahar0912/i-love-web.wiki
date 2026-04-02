@@ -73,16 +73,28 @@
 
 **Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS**
 
-- Client-side JS
+- Client-side JS is JavaScript dat je gebruikt om bijvoorbeeld micro-animaties te maken en server-side JS is wat in de server.js file staat. Hier komen alle server gerelateerde code te staan om gegevens op te halen in de database bijvoorbeeld. JS in browsers is onbetrouwbaarder dan NodeJS, want developers hebben geen controle over JS in browsers. Dit ligt aan de browser versie die gebruikers gebruiken, of bepaalde dingen worden ondersteund of niet. **(3p)**
 
-Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views
+**Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views**
 
-Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter
+- Ja, dit kan ik. **(3p)**
 
-Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code
+**Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter**
 
-Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix
+- Ja, dit kan ik. **(3p)**
 
-Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen
+**Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code**
 
-Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection
+- Ja, dit weet ik. **(3p)**
+
+**Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix**
+
+- Ja, dit weet ik. **(3p)**
+
+**Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen**
+
+- Klopt, dat weet ik niet. Voor testen betekent dit dat nooit iets 100% toegankelijk kan zijn en dat we dus de meeste toegankelijke technieken moeten gebruiken voor gebruikers. **(3p)**
+
+**Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection**
+
+- Progressive Enhancement betekent eerst puur simpele HTML gebruiken, vervolgens met CSS styling geven en als laatste stap geleidelijk Enhancement toepassen om nieuwe technieken toe te passen. Als die nieuwe technieken niet werken heb je dan een fallback die het wel doet.
