@@ -1,7 +1,7 @@
 ## Vragenlijst Sprint 7
 **Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken**
 
-- Liquid is een dynamische taal dat ervoor zorgt dat het in simpele HTML wordt gezet. (1p)
+- Liquid is een dynamische taal dat ervoor zorgt dat het in simpele HTML wordt gezet. **(1p)**
 
 **Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code**
 
