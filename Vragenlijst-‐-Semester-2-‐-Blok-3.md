@@ -99,4 +99,4 @@
 
 - Progressive Enhancement betekent eerst puur simpele HTML gebruiken, vervolgens met CSS styling geven en als laatste stap geleidelijk Enhancement toepassen om nieuwe technieken toe te passen. Als die nieuwe technieken niet werken heb je dan een fallback die het wel doet. **(3p)**
 
-**- Totaal aantal punten: 57p**
+**- Totaal aantal punten: 57,5p**
