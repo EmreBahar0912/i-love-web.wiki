@@ -71,6 +71,8 @@ Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, brows
 
 Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection
 
+**- Totaal aantal punten: np**
+
 ## Vragenlijst Sprint 9
 **Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken**
 
