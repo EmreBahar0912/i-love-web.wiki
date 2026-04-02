@@ -41,35 +41,63 @@
 
 **Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen**
 
-- Antwoord
+- Ja, dit kan ik. **(3p)**
 
-Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen
+**Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen**
 
-Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials
+- Liquid zorgt ervoor dat dynamische data in simpele HTML wordt omgezet. View is de folder waar de Liquid bestanden worden gezet en partials file. Server-side rendering is data ophalen posten renderen in browser. Dynamische data bijvoorbeeld door {{ person.age }}. **(3p)**
 
-Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken
+**Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials**
 
-Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter
+- Ja, dit weet ik. Door in de folder partials Liquid bestanden toe te voegen en die kun je dan gebruiken voor dingen die vaker herhaald moeten worden. **(3p)**
 
-Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view
+**Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken**
 
-Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript
+- Ik weet alleen de loop. **(1p)**
 
-Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises
+**Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter**
 
-Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS
+- Hier voldoe ik nog niet aan. **(0p)**
 
-Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views
+**Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view**
 
-Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter
+- Ik weet alleen de for loops. **(1p)**
 
-Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code
+**Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript**
 
-Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix
+- Nee, nog niet zo goed. **(0p)**
 
-Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen
+**Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises**
 
-Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection
+- Nee, dit weet ik nog niet. **(0p)**
+
+**Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS**
+
+- Client-side JS is de JavaScript waarmee je bijvoorbeeld een button interactief mee wil maken. Server-side JS is alles in server.js bestand. Dat laatste weet ik nog niet. **(0p)**
+
+**Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views**
+
+- Ja, dit kan ik. **(2p)**
+
+**Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter**
+
+- Ja, dit kan ik. **(3p)**
+
+**Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code**
+
+- Nee, ik ken dat principe nog niet zo goed en heb het niet toegepast. **(0p)**
+
+**Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix**
+
+- Nee, nog niet. **(0p)**
+
+**Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen**
+
+- Dat klopt ik weet dat niet. Ik weet nog niet zo goed wat dat betekent voor het testen. **(2p)**
+
+**Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection**
+
+- Nee, dit weet ik nog niet. **(0p)**
 
 **- Totaal aantal punten: np**
 
