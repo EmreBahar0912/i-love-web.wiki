@@ -1,0 +1,88 @@
+## Vragenlijst sprint 9
+**Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken**
+
+- Antwoord
+
+**Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code**
+
+- Antwoord
+
+**Ik kan met commando’s in de terminal een NodeJS project starten en stoppen, en kan uitleggen wanneer herstarten nodig is**
+
+- Met de commando npm start in de terminal kun je een NodeJS project starten en met de commando crtl + c kun je het stoppen. Herstarten is nodig wanneer je wijzigingen hebt gedaan in server.js. **(3p)**
+
+**Ik heb een strategie voor debuggen in NodeJS, en weet hoe ik console.log() in kan zetten en uit kan lezen op de server**
+
+- Ja, ik weet waar en wanneer ik console.log() moet gebruiken en hoe ik dit kan lezen in de terminal met bijvoorbeeld de statuscodes die worden teruggegeven. **(2p)**
+
+**Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken**
+
+- Ik weet wat URLs zijn. Ik kan routes aanmaken in de server.js bestand. Ik heb error en success states gebruikt en deze toegepast in de URL. **(2p)**
+
+**Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp**
+
+- Ja, ik weet wat het is. Ik heb veel Express routes aangemaakt met daarbij de bijbehorende paramaters zoals filter, fields & sort met daarbij de data die ervoor nodig zijn. Ik kan heb hiervoor ook een eigen URL ontwerp voor gemaakt in Figma. **(3p)**
+
+**Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken**
+
+- Ja dit weet ik. Je gebruikt request om data op te vragen uit de database en response om de opgevraagde/opgehaalde data te renderen in de browser. **(3p)**
+
+**Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen**
+
+- Ik weet wat een query parameter is, dit is het stukje die na `params = {` komt te staan om bijvoorbeeld te kunnen filteren. **(2p)**
+
+**Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is**
+
+- HTTP (HyperText Transfer Protocol) is het fundamentele protocol dat de regels bepaalt voor communicatie tussen webbrowsers (clients) en webservers op het internet. GET method houdt in dat je data ophaalt uit de database. POST method is dat je iets data naar de database opstuurt en in de browser rendered. Maar POST kan ook een DELETE zijn, omdat je een POST uitvoert om gegevens uit de database te verwijderen. **(3p)**
+
+**Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints**
+
+- REST API is een set regels waarmee softwareprogramma's via het internet met elkaar communiceren. JSON data is een tekst gestructureerd volgens strikte regels (JavaScript Object Notation). **(3p)**
+
+**Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen**
+
+- Ja, dit kan ik. **(3p)**
+
+**Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen**
+
+- Liquid zorgt ervoor dat dynamische data omgezet wordt naar begrijpelijke/leesbare HTML om het zo simpel te zeggen. View is het folder waar al je Liquid bestanden in zitten. In je view heb je dan weer partials waar je ook Liquid bestanden in zitten die je vaker gebruikt, zodat je jezelf niet vaak hoeft te herhalen (DRY). Server-side-rendering houdt in dat je data ophaalt uit de database in de server door middel van een GET method. Vervolgens zet je het Liquid om in dynamische code die het vervolgens omzet in leesbare HTML. Je rendered dit in de browser door bijvoorbeeld in Liquid {{ story.id }} te zetten. Dit wordt dan vervolgens omgezet in leesbare HTML in de browser. **(3p)**
+
+**Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials**
+
+- Ja, dit weet ik. **(3p)**
+
+**Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken**
+
+- Ja, dit weet ik. **(2,5p)**
+
+**Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter**
+
+- Dit moet door middel van {{ story.id | json }} te zetten, maar ik heb het zelf (nog) niet toegepast in mijn project. **(1p)**
+
+**Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view**
+
+- Ja dit weet ik (bijvoorbeeld `if` & `else`.) Ik weet ook hoe ik loops kan gebruiken in een Liquid view. **(3p)**
+
+**Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript**
+
+- Komt nog.
+
+**Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises**
+
+- Komt nog.
+
+**Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS**
+
+- Client-side JS
+
+Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views
+
+Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter
+
+Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code
+
+Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix
+
+Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen
+
+Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection
