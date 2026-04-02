@@ -98,3 +98,5 @@
 **Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection**
 
 - Progressive Enhancement betekent eerst puur simpele HTML gebruiken, vervolgens met CSS styling geven en als laatste stap geleidelijk Enhancement toepassen om nieuwe technieken toe te passen. Als die nieuwe technieken niet werken heb je dan een fallback die het wel doet. **(3p)**
+
+**- Totaal aantal punten: 57p**
