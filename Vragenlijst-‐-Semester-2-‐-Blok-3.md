@@ -1,25 +1,47 @@
 ## Vragenlijst Sprint 7
-Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken
+**Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken**
 
-Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code
+- Liquid is een dynamische taal dat ervoor zorgt dat het in simpele HTML wordt gezet. (1p)
 
-Ik kan met commando’s in de terminal een NodeJS project starten en stoppen, en kan uitleggen wanneer herstarten nodig is
+**Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code**
 
-Ik heb een strategie voor debuggen in NodeJS, en weet hoe ik console.log() in kan zetten en uit kan lezen op de server
+- Ik weet alleen dat package.json een open source code is. **(1p)**
 
-Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken
+**Ik kan met commando’s in de terminal een NodeJS project starten en stoppen, en kan uitleggen wanneer herstarten nodig is**
 
-Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp
+- Opstarten met npm start en stoppen met crtl + c en dan y. Je herstart wanneer je aanpassingen hebt aangemaakt in server.js. **(3p)**
 
-Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken
+**Ik heb een strategie voor debuggen in NodeJS, en weet hoe ik console.log() in kan zetten en uit kan lezen op de server**
 
-Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen
+- Nee, dit heb ik niet. **(0p)**
 
-Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is
+**Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken**
 
-Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints
+- Ik weet dit deels, bijvoorbeeld `.../student`. **(1p)**
 
-Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen
+**Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp**
+
+- Ja, dit weet en kan ik. Je routes zijn de URL's waarmee je nieuwe paramaters uitvoert. Ik kan ook een eigen route aanmaken met mn eigen URL ontwerp. **(3p)**
+
+**Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken**
+
+- Request is wat je opvraagt uit de database en response is dat je de opgevraagde data laat renderen in de browser. **(2p)**
+
+**Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen**
+
+- Een query parameter is de parameter waarmee je data ophaalt doormiddel van filter, sort en fields bijvoorbeeld. **(2p)**
+
+**Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is**
+
+- Ik snap nog niet zo goed wat HTTP is. GET is data ophalen uit database en POST date sturen naar de database. NodeJS is server door data ophalen en opsturen en client om het te renderen in de browser. **(2p)**
+
+**Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints**
+
+- REST API is de URL waarmee je bijvoorbeeld filters meegeeft. Valide JSON data is volgens goeie syntax. Ik kan JSON data fetchen via verschillende API endpoints. **(2p)**
+
+**Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen**
+
+- Antwoord
 
 Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen
 
