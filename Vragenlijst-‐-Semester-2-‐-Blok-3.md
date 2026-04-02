@@ -101,6 +101,8 @@
 
 **- Totaal aantal punten: 35p**
 
+<hr>
+
 ## Vragenlijst Sprint 9
 **Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken**
 
