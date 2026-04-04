@@ -44,3 +44,17 @@ Detecteert of de gebruiker minder data wil verbruiken, bijvoorbeeld op een mobie
 Detecteert of de gebruiker een hoog contrast modus gebruikt, zoals in Windows. De browser overschrijft dan zelf kleuren — jij zorgt dat je UI dat netjes ondersteunt.
 
 <img width="355" height="201" alt="image" src="https://github.com/user-attachments/assets/ca8d2bc6-f5c4-4c65-beb3-a5db1473a895" />
+
+***
+
+### @View-transition
+
+**Wat is het?**
+View Transitions is een browser-API waarmee je vloeiende animaties kunt maken tussen twee staten van een pagina, of zelfs tussen verschillende pagina's. Het zorgt ervoor dat content niet abrupt "knipt" maar soepel overgaat.
+
+<img width="1236" height="331" alt="image" src="https://github.com/user-attachments/assets/51ba33fb-f7f7-4cd5-83ea-e2a8ed878af4" />
+
+**Bronnen**
+
+- [CSS Tricks](https://css-tricks.com/toe-dipping-into-view-transitions/)
+- [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@view-transition)
