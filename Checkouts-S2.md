@@ -91,4 +91,15 @@ Zorgt dat een string aan text gelezen kan worden in JS als JSON.
 Er waren geen checkouts in week 3.
 
 # Sprint 8
-Er waren geen checkouts in Sprint 8.
+
+## Week 1
+Er waren geen checkouts in week 1.
+
+## Week 2
+
+### Ma 9 mrt
+- Waar leg jij de grens qua nette URLs ontwerpen?
+
+**Antwoord:** *Ik vind het belangrijk dat URLs zo kort mogelijk zijn, maar tegelijkertijd ook voldoende informatie geven over de pagina waarop je als gebruiker zit. Dit kan best lastig zijn, dus daarom vind ik het ook belangrijk om er met een docent en/of student erover te praten van wat zij ervan vinden (testen).*
+
+- Wat heeft het driestappenplan te maken met server-side-rendering
