@@ -138,6 +138,15 @@ Er waren geen checkouts in week 1.
 # Sprint 9
 
 ## Week 2
+
+### Ma 23 mrt
 - Welke enhancement strategieën zijn er, en welke heb je al toegepast in de deeltaak?
 
-**Antwoord:**[Enhancement strategieën](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#strategie%C3%ABn-en-voorbeelden-voor-verschillende-enhancements). Ik heb `cascade`, `@media` & ``
+**Antwoord:** *[Enhancement strategieën](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#strategie%C3%ABn-en-voorbeelden-voor-verschillende-enhancements). Ik heb `cascade`, `@media`, `feature detection in JS` & `in HTML zelf`. toegepast in mijn eigen project.*
+
+## Week 3
+
+### Ma 30 mrt
+- Welke User preference media features ga jij toepassen in jouw project?
+
+**Antwoord:** *`@media (prefers-color-scheme)` & `@media (prefers-reduced-motion)`.*
