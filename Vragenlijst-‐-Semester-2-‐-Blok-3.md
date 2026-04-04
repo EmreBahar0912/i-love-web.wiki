@@ -120,6 +120,9 @@
 
 - Ja, ik weet waar en wanneer ik console.log() moet gebruiken en hoe ik dit kan lezen in de terminal met bijvoorbeeld de statuscodes die worden teruggegeven. **(2p)**
 
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/blob/6a25f6c681b1c8a944a130dcb28de33a9df86757/server.js#L49-L50
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/blob/6a25f6c681b1c8a944a130dcb28de33a9df86757/server.js#L54-L57
+
 **Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken**
 
 - Ik weet wat URLs zijn. Ik kan routes aanmaken in de server.js bestand. Ik heb error en success states gebruikt en deze toegepast in de URL. **(2p)**
@@ -127,6 +130,8 @@
 **Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp**
 
 - Ja, ik weet wat het is. Ik heb veel Express routes aangemaakt met daarbij de bijbehorende paramaters zoals filter, fields & sort met daarbij de data die ervoor nodig zijn. Ik kan heb hiervoor ook een eigen URL ontwerp voor gemaakt in Figma. **(3p)**
+
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/blob/6a25f6c681b1c8a944a130dcb28de33a9df86757/server.js#L61-L76
 
 **Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken**
 
@@ -136,6 +141,8 @@
 
 - Ik weet wat een query parameter is, dit is het stukje die na `params = {` komt te staan om bijvoorbeeld te kunnen filteren. **(2p)**
 
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/blob/6a25f6c681b1c8a944a130dcb28de33a9df86757/server.js#L81-L84
+
 **Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is**
 
 - HTTP (HyperText Transfer Protocol) is het fundamentele protocol dat de regels bepaalt voor communicatie tussen webbrowsers (clients) en webservers op het internet. GET method houdt in dat je data ophaalt uit de database. POST method is dat je iets data naar de database opstuurt en in de browser rendered. Maar POST kan ook een DELETE zijn, omdat je een POST uitvoert om gegevens uit de database te verwijderen. **(3p)**
@@ -144,9 +151,15 @@
 
 - REST API is een set regels waarmee softwareprogramma's via het internet met elkaar communiceren. JSON data is een tekst gestructureerd volgens strikte regels (JavaScript Object Notation). **(3p)**
 
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/blob/6a25f6c681b1c8a944a130dcb28de33a9df86757/server.js#L48
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/blob/6a25f6c681b1c8a944a130dcb28de33a9df86757/server.js#L52-L53
+
 **Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen**
 
 - Ja, dit kan ik. **(3p)**
+
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/blob/6a25f6c681b1c8a944a130dcb28de33a9df86757/server.js#L149-L153
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/blob/6a25f6c681b1c8a944a130dcb28de33a9df86757/server.js#L112-L127
 
 **Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen**
 
@@ -156,9 +169,14 @@
 
 - Ja, dit weet ik. **(3p)**
 
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality
+
 **Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken**
 
-- Ja, dit weet ik. **(2,5p)**
+- Ja, dit weet ik. Je kunt ze vinden bij de website van Liquid Shopify. **(3p)**
+
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/blob/6a25f6c681b1c8a944a130dcb28de33a9df86757/views/collectie.liquid#L5-L10
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/blob/6a25f6c681b1c8a944a130dcb28de33a9df86757/views/partials/story.liquid#L2
 
 **Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter**
 
@@ -167,6 +185,9 @@
 **Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view**
 
 - Ja dit weet ik (bijvoorbeeld `if` & `else`.) Ik weet ook hoe ik loops kan gebruiken in een Liquid view. **(3p)**
+
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/blob/6a25f6c681b1c8a944a130dcb28de33a9df86757/views/collectie.liquid#L5-L10
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/blob/6a25f6c681b1c8a944a130dcb28de33a9df86757/views/partials/story.liquid#L2
 
 **Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript**
 
@@ -184,6 +205,9 @@
 
 - Ja, dit kan ik. **(3p)**
 
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/blob/6a25f6c681b1c8a944a130dcb28de33a9df86757/server.js#L203-L237
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/blob/6a25f6c681b1c8a944a130dcb28de33a9df86757/server.js#L239-L261
+
 **Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter**
 
 - Ja, dit kan ik. **(3p)**
@@ -192,9 +216,13 @@
 
 - Ja, dit weet ik. **(3p)**
 
+https://github.com/EmreBahar0912/server-side-rendering-server-side-website/commit/74636a010a310a7cf3ec89af261779198ba0ea71
+
 **Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix**
 
 - Ja, dit weet ik. **(3p)**
+
+https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/blob/6a25f6c681b1c8a944a130dcb28de33a9df86757/views/collectie.liquid#L5-L20
 
 **Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen**
 
@@ -204,4 +232,6 @@
 
 - Progressive Enhancement betekent eerst puur simpele HTML gebruiken, vervolgens met CSS styling geven en als laatste stap geleidelijk Enhancement toepassen om nieuwe technieken toe te passen. Als die nieuwe technieken niet werken heb je dan een fallback die het wel doet. **(3p)**
 
-**- Totaal aantal punten: 57,5p**
+https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#strategie%C3%ABn-en-voorbeelden-voor-verschillende-enhancements
+
+**- Totaal aantal punten: 58p**
