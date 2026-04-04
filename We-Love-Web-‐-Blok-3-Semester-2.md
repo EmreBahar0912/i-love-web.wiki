@@ -36,6 +36,8 @@ Dit kan bijdragen aan:
 - Minder complexe code
 - Betere controle over interacties (wat ook relevant is voor toegankelijkheid)
 
+***
+
 ### Gastspreker: Bram Duvigneau
 
 Bram Duvigneau deelde zijn persoonlijke ervaringen binnen softwareontwikkeling. Hij begon oorspronkelijk als backend developer, maar ontwikkelde gaandeweg een interesse in toegankelijkheid en het bouwen van producten met maatschappelijke impact.
