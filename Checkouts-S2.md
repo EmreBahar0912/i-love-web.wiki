@@ -104,14 +104,29 @@ Er waren geen checkouts in week 1.
 
 - Wat heeft het driestappenplan te maken met server-side rendering en callbacks?
 
-**Antwoord:** *`Async` & `await`.
+**Antwoord:** *`Async` & `await`.*
 
 - Welke van de drie manieren van routes aanmaken heb je al gebruikt?
 
 **Antwoord:** *Statische routes en dynamische routes met parameters.*Wat zou je in jouw project nog anders dan HTML als response kunnen sturen?
 
-Bijvoorbeeld JSON (voor APIs), plain text, of bestanden zoals afbeeldingen of PDF’s.
-Wat moet een goede 404 pagina volgens jou bevatten?
-Een duidelijke foutmelding, navigatie terug naar de site en eventueel een zoekfunctie of links naar populaire pagina’s.
-Welke bron ga je raadplegen om meer over regular expressions te leren?
-Bijvoorbeeld MDN Web Docs of regex101.com voor uitleg en oefenen.
+- Wat moet een goede 404 pagina volgens jou bevatten?
+
+**Antwoord:** *Een duidelijke foutmelding en navigatie terug naar de site.*
+
+- Welke bron ga je raadplegen om meer over regular expressions te leren?
+
+**Antwoord:** *MDN Web Docs.*
+
+### Wo 11 mrt
+- Welke notatie gebruik jij in je project om data op te halen uit Directus?
+
+**Antwoord:** *Ik gebruik de {{ story.id }} notatie bijvoorbeeld.*
+
+- Hoeveel experimenten met de query parameter in Directus heb je kunnen maken?
+
+**Antwoord:** *Ik heb een aantal basisparameters zoals fields, filter en sort uitgeprobeerd.*
+
+- Hoeveel van de 51 Liquid filters heb je al uitgeprobeerd?
+
+**Antwoord:** *Uit m'n hoofd heb ik er 3 gebruikt; `for loop` `if/else` & `truncate`.*
