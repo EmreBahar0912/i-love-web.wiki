@@ -90,6 +90,8 @@ Zorgt dat een string aan text gelezen kan worden in JS als JSON.
 ## Week 3
 Er waren geen checkouts in week 3.
 
+***
+
 # Sprint 8
 
 ## Week 1
@@ -129,4 +131,4 @@ Er waren geen checkouts in week 1.
 
 - Hoeveel van de 51 Liquid filters heb je al uitgeprobeerd?
 
-**Antwoord:** *Uit m'n hoofd heb ik er 3 gebruikt; `for loop` `if/else` & `truncate`.*
+**Antwoord:** *Uit m'n hoofd heb ik er 3 gebruikt; `for loop`, `if/else` & `truncate`.*
