@@ -61,6 +61,6 @@ View Transitions is een browser-API waarmee je vloeiende animaties kunt maken tu
 
 ***
 
-### <Details>
+### Details
 
 Ik heb hiernaast ook geleerd hoe je met `interpolate-size`, `content-visibility` & `transition-behavior` moet werken met daarbij Progressive Enhancement toegepast. Volledige documentatie hierover vind je in deze [issue](https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionality/issues/20#issuecomment-4161757593).
