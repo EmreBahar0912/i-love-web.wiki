@@ -102,4 +102,16 @@ Er waren geen checkouts in week 1.
 
 **Antwoord:** *Ik vind het belangrijk dat URLs zo kort mogelijk zijn, maar tegelijkertijd ook voldoende informatie geven over de pagina waarop je als gebruiker zit. Dit kan best lastig zijn, dus daarom vind ik het ook belangrijk om er met een docent en/of student erover te praten van wat zij ervan vinden (testen).*
 
-- Wat heeft het driestappenplan te maken met server-side-rendering
+- Wat heeft het driestappenplan te maken met server-side rendering en callbacks?
+
+**Antwoord:** *`Async` & `await`.
+
+- Welke van de drie manieren van routes aanmaken heb je al gebruikt?
+
+**Antwoord:** *Statische routes en dynamische routes met parameters.*Wat zou je in jouw project nog anders dan HTML als response kunnen sturen?
+
+Bijvoorbeeld JSON (voor APIs), plain text, of bestanden zoals afbeeldingen of PDF’s.
+Wat moet een goede 404 pagina volgens jou bevatten?
+Een duidelijke foutmelding, navigatie terug naar de site en eventueel een zoekfunctie of links naar populaire pagina’s.
+Welke bron ga je raadplegen om meer over regular expressions te leren?
+Bijvoorbeeld MDN Web Docs of regex101.com voor uitleg en oefenen.
