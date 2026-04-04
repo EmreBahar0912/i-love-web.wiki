@@ -4,7 +4,7 @@ Tijdens deze sessie gaf Susan Lau, werkzaam bij _**Campspace**_, inzicht in vers
 
 **Databases en zoekfunctionaliteit**
 
-Een belangrijk onderdeel binnen moderne webapplicaties is het efficiënt omgaan met data. Hierbij werd het gebruik van _**Elasticsearch **_ genoemd als oplossing voor database- en zoekfunctionaliteit.
+Een belangrijk onderdeel binnen moderne webapplicaties is het efficiënt omgaan met data. Hierbij werd het gebruik van _**Elasticsearch**_ genoemd als oplossing voor database- en zoekfunctionaliteit.
 
 **Elasticsearch maakt het mogelijk om:**
 
