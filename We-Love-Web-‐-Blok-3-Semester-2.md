@@ -1,3 +1,79 @@
+### Gastspreker: Susan Lau (Campspace)
+
+Tijdens deze sessie gaf Susan Lau, werkzaam bij _**Campspace**_, inzicht in verschillende praktische aspecten van webdevelopment. De nadruk lag op hoe technische keuzes en samenwerking tussen disciplines bijdragen aan een goed functionerende website.
+
+**Databases en zoekfunctionaliteit**
+
+Een belangrijk onderdeel binnen moderne webapplicaties is het efficiënt omgaan met data. Hierbij werd het gebruik van _**Elasticsearch **_ genoemd als oplossing voor database- en zoekfunctionaliteit.
+
+**Elasticsearch maakt het mogelijk om:**
+
+- Grote hoeveelheden data snel te doorzoeken
+- Relevante zoekresultaten te tonen
+- Schaalbare zoekoplossingen te implementeren
+
+Dit is vooral relevant voor platforms waar gebruikers afhankelijk zijn van zoekfuncties om content te vinden.
+
+**Paginering (Pagination)**
+
+Daarnaast kwam het concept _**pagination**_ aan bod. Dit gaat over de manier waarop content over meerdere pagina’s wordt verdeeld.
+
+Belangrijke vragen hierbij zijn:
+
+- Hoe navigeert een gebruiker naar de volgende pagina?
+- Hoe blijft de gebruikerservaring overzichtelijk bij veel data?
+
+Een goede implementatie van paginering draagt bij aan:
+
+- Betere performance
+- Meer overzicht voor de gebruiker
+- Efficiënter datagebruik
+
+**Samenwerking tussen frontend en backend**
+
+Een essentieel onderdeel van development is de samenwerking tussen frontend- en backendontwikkelaars. Tijdens de sessie werd benadrukt dat het belangrijk is om duidelijke afspraken te maken over waar data wordt verwerkt en geladen.
+
+In sommige gevallen kan het efficiënter zijn om:
+
+- Data al in de backend te verwerken
+- Logica niet onnodig naar de frontend te verplaatsen
+
+Goede communicatie tussen beide disciplines voorkomt misverstanden en zorgt voor een efficiënter ontwikkelproces.
+
+**Belang van programmeertalen en syntax**
+
+Er werd ook stilgestaan bij het belang van het beheersen van de juiste syntax van programmeertalen. Specifiek werd _**Liquid**_ genoemd, een templatingtaal die vaak wordt gebruikt binnen webomgevingen.
+
+Het goed begrijpen van syntax:
+
+- Voorkomt fouten in de code
+- Zorgt voor efficiënter werken
+- Maakt samenwerking met andere developers eenvoudiger
+
+**Werken met realistische content**
+
+Een belangrijk advies was om tijdens het ontwikkelen van een website zo dicht mogelijk bij de uiteindelijke productieomgeving te blijven. Dit betekent onder andere dat je werkt met echte of realistische content in plaats van tijdelijke “dummytekst”.
+
+Voordelen hiervan zijn:
+
+- Betere inschatting van design en layout
+- Minder verrassingen in de eindfase
+- Realistischere gebruikerservaring tijdens ontwikkeling
+
+**Gebruik van AI binnen development**
+
+Tot slot werd het gebruik van AI besproken. De boodschap hierbij was duidelijk: maak er gebruik van wanneer het nodig is, maar zorg er ook voor dat je begrijpt hoe je ermee omgaat.
+
+AI kan ondersteunen bij:
+
+- Sneller oplossen van problemen
+- Genereren van codevoorstellen
+- Leren van nieuwe technieken
+
+Het is echter belangrijk om kritisch te blijven en AI te zien als hulpmiddel, niet als vervanging van eigen kennis en inzicht.
+
+***
+
 ### Gastspreker: Robin (Q42)
 
 Tijdens de sessie gaf Robin, werkzaam bij _**Q42**_, een inkijk in hoe toegankelijkheid (accessibility) in de praktijk wordt toegepast binnen digitale producten. Q42 staat bekend om projecten zoals de interactieve puzzelomgeving van _**NRC**_, waaronder de NRC Puzzelhub.
