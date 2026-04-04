@@ -132,3 +132,12 @@ Er waren geen checkouts in week 1.
 - Hoeveel van de 51 Liquid filters heb je al uitgeprobeerd?
 
 **Antwoord:** *Uit m'n hoofd heb ik er 3 gebruikt; `for loop`, `if/else` & `truncate`.*
+
+***
+
+# Sprint 9
+
+## Week 2
+- Welke enhancement strategieën zijn er, en welke heb je al toegepast in de deeltaak?
+
+**Antwoord:**[Enhancement strategieën](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#strategie%C3%ABn-en-voorbeelden-voor-verschillende-enhancements). Ik heb `cascade`, `@media` & ``
