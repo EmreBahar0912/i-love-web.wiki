@@ -124,11 +124,11 @@ https://github.com/EmreBahar0912/connect-your-tribe-squad-page/blob/1ef3dcc5133e
 ## Vragenlijst Sprint 9
 **Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken**
 
-- Antwoord
+- Node.js is een runtime waarmee je JavaScript buiten de browser kunt draaien. Express is een framework dat het makkelijk maakt om daar een webserver mee te bouwen. Liquid is een template-taal waarmee je dynamische HTML-pagina's genereert en samen laat je Express op verzoeken reageren door Liquid-templates te vullen met data en als HTML terug te sturen. **(3p)**
 
 **Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code**
 
-- Antwoord
+- Package.json is het configuratiebestand van je project waarin staat welke npm-packages je nodig hebt en met npm install download je die packages. **(2p)**
 
 **Ik kan met commando’s in de terminal een NodeJS project starten en stoppen, en kan uitleggen wanneer herstarten nodig is**
 
@@ -209,11 +209,11 @@ https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionali
 
 **Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript**
 
-- Komt nog.
+- Variabelen bewaren data, functions zijn herbruikbare stukken code, keywords zijn woorden zoals bijvoorbeeld `if` en `const`, een array is een lijst, een string is eene tekst. **(2p)**
 
 **Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises**
 
-- Komt nog.
+- Nee, dit snap ik nog niet. **(0p)**
 
 **Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS**
 
@@ -252,4 +252,4 @@ https://github.com/EmreBahar0912/the-web-is-for-everyone-interactive-functionali
 
 https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#strategie%C3%ABn-en-voorbeelden-voor-verschillende-enhancements
 
-**- Totaal aantal punten: 58p**
+**- Totaal aantal punten: 65p**
