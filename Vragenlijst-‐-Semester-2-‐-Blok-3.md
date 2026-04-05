@@ -23,6 +23,8 @@
 
 - Ja, dit weet en kan ik. Je routes zijn de URL's waarmee je nieuwe paramaters uitvoert. Ik kan ook een eigen route aanmaken met mn eigen URL ontwerp. **(3p)**
 
+https://github.com/EmreBahar0912/connect-your-tribe-squad-page/blob/1ef3dcc5133e84ab1ccd4bc4a9f0d60202f61387/server.js#L86-L102
+
 **Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken**
 
 - Request is wat je opvraagt uit de database en response is dat je de opgevraagde data laat renderen in de browser. **(2p)**
@@ -30,6 +32,8 @@
 **Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen**
 
 - Een query parameter is de parameter waarmee je data ophaalt doormiddel van filter, sort en fields bijvoorbeeld. **(2p)**
+
+https://github.com/EmreBahar0912/connect-your-tribe-squad-page/blob/1ef3dcc5133e84ab1ccd4bc4a9f0d60202f61387/server.js#L86-L92
 
 **Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is**
 
@@ -39,21 +43,31 @@
 
 - REST API is de URL waarmee je bijvoorbeeld filters meegeeft. Valide JSON data is volgens goeie syntax. Ik kan JSON data fetchen via verschillende API endpoints. **(2p)**
 
+https://github.com/EmreBahar0912/connect-your-tribe-squad-page/blob/1ef3dcc5133e84ab1ccd4bc4a9f0d60202f61387/server.js#L94-L98
+
 **Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen**
 
 - Ja, dit kan ik. **(3p)**
+
+https://github.com/EmreBahar0912/connect-your-tribe-squad-page/blob/1ef3dcc5133e84ab1ccd4bc4a9f0d60202f61387/server.js#L106-L112
 
 **Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen**
 
 - Liquid zorgt ervoor dat dynamische data in simpele HTML wordt omgezet. View is de folder waar de Liquid bestanden worden gezet en partials file. Server-side rendering is data ophalen posten renderen in browser. Dynamische data bijvoorbeeld door {{ person.age }}. **(3p)**
 
+https://github.com/EmreBahar0912/connect-your-tribe-squad-page/blob/1ef3dcc5133e84ab1ccd4bc4a9f0d60202f61387/views/index.liquid#L14-L19
+
 **Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials**
 
 - Ja, dit weet ik. Door in de folder partials Liquid bestanden toe te voegen en die kun je dan gebruiken voor dingen die vaker herhaald moeten worden. **(3p)**
 
+https://github.com/EmreBahar0912/connect-your-tribe-squad-page/blob/main/views/partials/head.liquid#L1-L9
+
 **Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken**
 
 - Ik weet alleen de loop. **(1p)**
+
+https://github.com/EmreBahar0912/connect-your-tribe-squad-page/blob/1ef3dcc5133e84ab1ccd4bc4a9f0d60202f61387/views/index.liquid#L14-L19
 
 **Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter**
 
@@ -62,6 +76,8 @@
 **Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view**
 
 - Ik weet alleen de for loops. **(1p)**
+
+https://github.com/EmreBahar0912/connect-your-tribe-squad-page/blob/1ef3dcc5133e84ab1ccd4bc4a9f0d60202f61387/views/index.liquid#L14-L19
 
 **Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript**
 
@@ -73,11 +89,13 @@
 
 **Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS**
 
-- Client-side JS is de JavaScript waarmee je bijvoorbeeld een button interactief mee wil maken. Server-side JS is alles in server.js bestand. Dat laatste weet ik nog niet. **(0p)**
+- Client-side JS is de JavaScript waarmee je bijvoorbeeld een button interactief mee wil maken. Server-side JS is alles in server.js bestand. Dat laatste weet ik nog niet. **(2p)**
 
 **Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views**
 
 - Ja, dit kan ik. **(2p)**
+
+https://github.com/EmreBahar0912/connect-your-tribe-squad-page/blob/1ef3dcc5133e84ab1ccd4bc4a9f0d60202f61387/server.js#L168-L218
 
 **Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter**
 
@@ -99,7 +117,7 @@
 
 - Nee, dit weet ik nog niet. **(0p)**
 
-**- Totaal aantal punten: 35p**
+**- Totaal aantal punten: 37p**
 
 <hr>
 
