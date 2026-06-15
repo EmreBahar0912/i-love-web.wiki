@@ -1,8 +1,7 @@
 # Joes Koppers
 
 * **Datum:** 22-05-2026
-* **Auteur:** Kayleigh (Laatste herziening: vorige week, 2 revisies)
-* **Organisatie / Concept:** we❤️web
+* **Auteur:** Emre
 
 ---
 
@@ -49,11 +48,10 @@ Als hybride professional (Designer/Developer) beschikt Joes over een specifiek p
 
 ---
 
-# 📄 Onderzoeksdocumentatie: User Research & UX Strategie – Bikkelhart
+# User Research & UX Strategie – Bikkelhart
 
 * **Datum:** 12-06-2026
-* **Auteur:** Kayleigh (Laatste herziening: 3 dagen geleden, 2 revisies)
-* **Organisatie / Concept:** we❤️web
+* **Auteur:** Emre
 
 ---
 
