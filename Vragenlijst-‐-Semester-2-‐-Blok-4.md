@@ -99,3 +99,5 @@
 **- Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS**
 
 - In HTML en CSS wel, maar in JS nog niet. **(2p)**
+
+- **TOTAAL: 43P**
