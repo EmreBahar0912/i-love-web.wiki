@@ -214,4 +214,4 @@
 
 - In HTML en CSS wel, maar in JS nog niet. Eerst simpele HTML gebruiken en daarna CSS stylen en vervolgens enhancen. **(2p)**
 
-- **TOTAAL: 43P**
+- **TOTAAL: 52P**
