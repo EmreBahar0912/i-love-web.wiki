@@ -1,0 +1,10 @@
+# Isha Gast
+Isha werkt als Frontend Developer bij Schiphol. Hij is gespecialiseerd in toegankelijkheid en probeert met zijn skills Schiphol volledig toegankelijk te maken voor iedereen (the web is for everyone).
+
+Isha liet als eerst voorbeelden zien waar toegankelijkheid eigenlijk wordt toegepast (buiten het web). Hierin vertelde hij dat hij mensen kent die in het dagelijks leven problemen ervaren door hun beperking. Denk bijvoorbeeld aan de metro's die niet consistent zijn met omroepen van metro's die aankomen voor slechtzienden. Zij zijn dan juist weer afhankelijk van geluid.
+Isha liet ook een video zien waarin een blinde gamer een combat game aan het spelen is en vertelde daarin hoe hij het ervaart om alleen maar afhankelijk te zijn van geluiden uit het spel. Denk bijvoorbeeld ook aan ondertitelingen bij filmpjes. Daar is een doof persoon niet alleen afhankelijk van, maar ook iemand die bijvoorbeeld in een drukke plek zit. Het toevoegen van dit soort elementen die op het eerste oog niet veel betekenen, hebben uiteindelijk toch wel een groot belang voor **iedereen**.
+Wie niet aan toegankelijkheid denkt, zegt dus dat het hem/haar niet boeit hoe andere mensen, die er juist wel afhankelijk van zijn, het leven doorbrengen. Best wel egoïstisch dus.
+
+Volgens Isha is het ook belangrijk om websites te blijven testen met doelgroepen die een beperking hebben. Een voorbeeld die hij gaf is het vragen van assistentie op de website van Schiphol. Een gebruiker die daar afhankelijk van is wilde assistentie reserveren voor haar vlucht. Ze doorzocht de website en na enige tijd kon ze het uiteindelijk vinden, helemaal onderin de Homepage...
+De optie voor toegankelijkheid was er dus wel, maar de **User Experience** was er niet. Dit is de reden waarom testen altijd belangrijk zal blijven.
+HTML is opzich zelf al toegankelijk, mits je het op de correcte manier gebruikt.
