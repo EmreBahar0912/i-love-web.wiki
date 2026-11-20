@@ -1,0 +1,1 @@
+- [Lois dropdownfilter info](https://github.com/loisaantjes/look-and-feel-corporate-identity/issues/24)
