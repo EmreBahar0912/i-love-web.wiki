@@ -1,2 +1,3 @@
 - [Lois dropdownfilter info](https://github.com/loisaantjes/look-and-feel-corporate-identity/issues/24)
-- [Gezamenlijke stylesheet feedback](https://github.com/Yeboahk4/look-and-feel-styleguide/issues/21)
+- [Gezamenlijke stylesheet feedback 1](https://github.com/Yeboahk4/look-and-feel-styleguide/issues/21)
+- [Gezamenlijke stylesheet feedback 2](https://github.com/SophieeDiepenmaat/look-and-feel-styleguide/issues/10)
